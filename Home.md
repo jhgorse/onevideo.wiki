@@ -28,5 +28,6 @@ The first reference implementation shall be on Linux, then OS X and Windows will
 * Network protocol testing for this application (MPTCP, SCTP, etc.)
 * AV codec addition
 * HW video support
+* Compressed video sources
 * Native OS X GUI
 * Native Windows GUI
