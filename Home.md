@@ -6,6 +6,10 @@ The primary goal is to showcase what is possible as bandwidth and latency scale 
 # Roadmap
 The first reference implementation shall be on Linux, then OS X and Windows will be ported.
 
+Legend:
+* ~~Complete~~
+* To be completed
+* (To be determined)
 ## Phase 1
 * Design and Documentation
 * Multiplatform support
@@ -20,6 +24,7 @@ The first reference implementation shall be on Linux, then OS X and Windows will
     * Stream health/quality metrics
     * Resilient to lossy network
 * Test framework
+* (Automatic crash reporting/Assisted log dump for bug report collection)
 
 ## Phase 2
 * Distributed user testing
