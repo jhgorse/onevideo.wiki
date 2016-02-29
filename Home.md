@@ -18,7 +18,7 @@ Legend:
     * Mac OS
     * Windows
 * ~~Peer-to-peer audio/video streaming for N > 2~~
-* Echo cancellation
+* Echo tactics (AEC)
 * ~~Local network peer discovery~~
 * Dynamic pipeline
     * Adaptive stream bitrate (for network congestion)
