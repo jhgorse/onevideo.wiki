@@ -7,9 +7,10 @@ The primary goal is to showcase what is possible as bandwidth and latency scale 
 The first reference implementation shall be on Linux, then OS X and Windows will be ported.
 
 Legend:
-* ~~Complete~~
+* ~~Completed~~
 * To be completed
 * (To be determined)
+
 ## Phase 1
 * Design and Documentation
 * Multiplatform support
